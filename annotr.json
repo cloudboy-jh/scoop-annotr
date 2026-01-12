@@ -1,12 +1,12 @@
 {
-    "version": "0.2.9",
+    "version": "0.2.17",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudboy-jh/annotr/releases/download/v0.2.9/annotr_0.2.9_windows_amd64.zip",
+            "url": "https://github.com/cloudboy-jh/annotr/releases/download/v0.2.17/annotr_0.2.17_windows_amd64.zip",
             "bin": [
                 "annotr.exe"
             ],
-            "hash": "703b6e355bbf4639fe450e23552b23a8ff20575f12b9ac2757d31ce0e4c2c751"
+            "hash": "a4f0877d998cbab575708d606dee7ba03065144743651e295339b0f66c0406a2"
         }
     },
     "homepage": "https://github.com/cloudboy-jh/annotr",
