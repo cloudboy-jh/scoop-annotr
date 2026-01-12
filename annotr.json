@@ -1,0 +1,15 @@
+{
+    "version": "0.2.7",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/cloudboy-jh/annotr/releases/download/v0.2.7/annotr_0.2.7_windows_amd64.zip",
+            "bin": [
+                "annotr.exe"
+            ],
+            "hash": "158f4a4200ba203bbac9563d0f705cad2ac4323954b0c1e6ff0b3a60aa8d7dd4"
+        }
+    },
+    "homepage": "https://github.com/cloudboy-jh/annotr",
+    "license": "MIT",
+    "description": "annotr - Fast local code commenting CLI"
+}
